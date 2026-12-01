@@ -22,3 +22,17 @@ A personal portfolio website introducing me and showcasing my projects.
 
 ## Author
 Vaishnavi
+## Live Demo
+https://vaishnaviposimsetty-debug.github.io/devfolio/
+
+## GitHub Repository
+https://github.com/vaishnaviposimsetty-debug/devfolio
+
+## Assignment Checklist
+- [x] Semantic HTML structure
+- [x] CSS variables for colors
+- [x] Flexbox layout
+- [x] CSS Grid for project cards
+- [x] Responsive media queries
+- [x] README documentation
+- [x] Deployed using GitHub Pages

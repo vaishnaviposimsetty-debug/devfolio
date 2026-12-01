@@ -36,3 +36,5 @@ https://github.com/vaishnaviposimsetty-debug/devfolio
 - [x] Responsive media queries
 - [x] README documentation
 - [x] Deployed using GitHub Pages
+ ## Project Status
+Completed and deployed successfully using GitHub Pages.
